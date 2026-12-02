@@ -80,6 +80,23 @@ releases** (0.x). It does not search shops for you yet.
 - 📴 **Offline, no account** – your catalogue lives on your device. No ads, and no notifications
   except the alerts you set.
 
+## 🚀 Get started
+
+Pick the file for your device on the [releases page](https://github.com/sudharamachandranrajeev/vastra-fashion-finds/releases):
+Android `.apk`, Windows setup `.exe`, Linux `.tar.gz`.
+
+**Linux, one command to install or update** (Arch, Omarchy, Ubuntu, Debian, Fedora). Paste it in a terminal
+(on Omarchy: `Super + Enter`):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/sudharamachandranrajeev/vastra-fashion-finds/main/install-linux.sh | bash
+```
+
+It installs the few libraries Vastra needs (on Arch and Omarchy with `pacman`), downloads the newest
+release, checks it is not damaged (SHA-256), and adds Vastra to your app menu. **To update, run the
+same line again**; your catalogue is kept. To remove the app:
+`curl -fsSL https://raw.githubusercontent.com/sudharamachandranrajeev/vastra-fashion-finds/main/install-linux.sh | bash -s -- --uninstall`. To read it first: [install-linux.sh](install-linux.sh).
+
 ## 🧭 How it works
 
 ```mermaid
